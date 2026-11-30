@@ -41,5 +41,17 @@
   "tarball_url": "https://api.github.com/repos/MinishLab/semble/tarball/v0.8.0",
   "zipball_url": "https://api.github.com/repos/MinishLab/semble/zipball/v0.8.0",
   "body": "## What's Changed\r\n* fix: honor .git/info/exclude at the search root by @nitayk in https://github.com/MinishLab/semble/pull/330\r\n* chore: Release 0.8.0 by @Pringled in https://github.com/MinishLab/semble/pull/335\r\n\r\n## New Contributors\r\n* @nitayk made their first contribution in https://github.com/MinishLab/semble/pull/330\r\n\r\n**Full Changelog**: https://github.com/MinishLab/semble/compare/v0.7.4...v0.8.0",
+  "reactions": {
+    "url": "https://api.github.com/repos/MinishLab/semble/releases/461769107/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
   "mentions_count": 2
 }
