@@ -14,12 +14,12 @@ x install semble
 
 ## Code insight
 
-Total: **151,991** lines of code across **175** files in the top 5 languages.
+Total: **178,489** lines of code across **181** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 141,124 | 0 | 0 | 105 |
-| Python | 10,647 | 190 | 1,937 | 66 |
+| Json | 167,556 | 0 | 0 | 111 |
+| Python | 10,713 | 188 | 1,955 | 66 |
 | Toml | 166 | 11 | 19 | 2 |
 | Makefile | 26 | 0 | 8 | 1 |
 | Sh | 24 | 6 | 4 | 1 |
@@ -32,27 +32,27 @@ Total: **151,991** lines of code across **175** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.8.0` (2026-11-28)
-- **Last commit**: 2026-12-04
+- **Latest**: `v0.9.0` (2026-12-05)
+- **Last commit**: 2026-12-05
 
 ## Popularity
 
-- **Stars**: 6,526 · **Forks**: 296 · **Open issues**: 135 · **Contributors**: 12
+- **Stars**: 6,528 · **Forks**: 296 · **Open issues**: 135 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 167 · **Open PRs**: 2 · **Closed issues**: 128 · **Open issues**: 7 · **Commits**: 170
+- **Releases**: 37 · **Merged PRs**: 168 · **Open PRs**: 1 · **Closed issues**: 128 · **Open issues**: 7 · **Commits**: 171
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 3 | 6 | 2 | 7 | 5 | 6 |
-| last60d | 2026-10-06 | 6 | 16 | 2 | 25 | 6 | 17 |
-| 90d | 2026-09-06 | 9 | 32 | 2 | 31 | 6 | 33 |
-| last180d | 2026-06-08 | 20 | 64 | 2 | 64 | 7 | 64 |
-| 360d | 2025-12-10 | 36 | 167 | 2 | 128 | 7 | 169 |
-| last720d | 2024-12-15 | 36 | 167 | 2 | 128 | 7 | 170 |
+| 30d | 2026-11-06 | 4 | 7 | 1 | 6 | 4 | 6 |
+| last60d | 2026-10-07 | 7 | 16 | 1 | 24 | 6 | 13 |
+| 90d | 2026-09-07 | 10 | 33 | 1 | 30 | 6 | 27 |
+| last180d | 2026-06-09 | 21 | 65 | 1 | 64 | 7 | 61 |
+| 360d | 2025-12-11 | 37 | 168 | 1 | 128 | 7 | 170 |
+| last720d | 2024-12-16 | 37 | 168 | 1 | 128 | 7 | 171 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for semble lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:06:06Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:16:58Z._
