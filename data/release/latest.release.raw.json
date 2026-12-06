@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/MinishLab/semble/releases/461769107",
-  "assets_url": "https://api.github.com/repos/MinishLab/semble/releases/461769107/assets",
-  "upload_url": "https://uploads.github.com/repos/MinishLab/semble/releases/461769107/assets{?name,label}",
-  "html_url": "https://github.com/MinishLab/semble/releases/tag/v0.8.0",
-  "id": 461769107,
+  "url": "https://api.github.com/repos/MinishLab/semble/releases/470320648",
+  "assets_url": "https://api.github.com/repos/MinishLab/semble/releases/470320648/assets",
+  "upload_url": "https://uploads.github.com/repos/MinishLab/semble/releases/470320648/assets{?name,label}",
+  "html_url": "https://github.com/MinishLab/semble/releases/tag/v0.9.0",
+  "id": 470320648,
   "author": {
     "login": "Pringled",
     "id": 12988240,
@@ -25,33 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOR7NeTM4bhgmT",
-  "tag_name": "v0.8.0",
+  "node_id": "RE_kwDOR7NeTM4cCIYI",
+  "tag_name": "v0.9.0",
   "target_commitish": "main",
-  "name": "v0.8.0",
+  "name": "v0.9.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-28T18:28:31Z",
-  "updated_at": "2026-11-28T18:30:01Z",
-  "published_at": "2026-11-28T18:30:01Z",
+  "created_at": "2026-12-05T12:52:21Z",
+  "updated_at": "2026-12-05T12:52:52Z",
+  "published_at": "2026-12-05T12:52:52Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/MinishLab/semble/tarball/v0.8.0",
-  "zipball_url": "https://api.github.com/repos/MinishLab/semble/zipball/v0.8.0",
-  "body": "## What's Changed\r\n* fix: honor .git/info/exclude at the search root by @nitayk in https://github.com/MinishLab/semble/pull/330\r\n* chore: Release 0.8.0 by @Pringled in https://github.com/MinishLab/semble/pull/335\r\n\r\n## New Contributors\r\n* @nitayk made their first contribution in https://github.com/MinishLab/semble/pull/330\r\n\r\n**Full Changelog**: https://github.com/MinishLab/semble/compare/v0.7.4...v0.8.0",
-  "reactions": {
-    "url": "https://api.github.com/repos/MinishLab/semble/releases/461769107/reactions",
-    "total_count": 1,
-    "+1": 1,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
-    "confused": 0,
-    "heart": 0,
-    "rocket": 0,
-    "eyes": 0
-  },
+  "tarball_url": "https://api.github.com/repos/MinishLab/semble/tarball/v0.9.0",
+  "zipball_url": "https://api.github.com/repos/MinishLab/semble/zipball/v0.9.0",
+  "body": "## What's Changed\r\n* chore: Emit literal Unicode in CLI and MCP JSON by @novadev94 in https://github.com/MinishLab/semble/pull/340\r\n* feat: replace BM25 with Shimmer by @Pringled in https://github.com/MinishLab/semble/pull/341\r\n\r\n## New Contributors\r\n* @novadev94 made their first contribution in https://github.com/MinishLab/semble/pull/340\r\n\r\n**Full Changelog**: https://github.com/MinishLab/semble/compare/v0.8.0...v0.9.0",
   "mentions_count": 2
 }
