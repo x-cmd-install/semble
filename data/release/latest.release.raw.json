@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/MinishLab/semble/releases/470320648",
-  "assets_url": "https://api.github.com/repos/MinishLab/semble/releases/470320648/assets",
-  "upload_url": "https://uploads.github.com/repos/MinishLab/semble/releases/470320648/assets{?name,label}",
-  "html_url": "https://github.com/MinishLab/semble/releases/tag/v0.9.0",
-  "id": 470320648,
+  "url": "https://api.github.com/repos/MinishLab/semble/releases/479275936",
+  "assets_url": "https://api.github.com/repos/MinishLab/semble/releases/479275936/assets",
+  "upload_url": "https://uploads.github.com/repos/MinishLab/semble/releases/479275936/assets{?name,label}",
+  "html_url": "https://github.com/MinishLab/semble/releases/tag/v0.9.1",
+  "id": 479275936,
   "author": {
     "login": "Pringled",
     "id": 12988240,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOR7NeTM4cCIYI",
-  "tag_name": "v0.9.0",
+  "node_id": "RE_kwDOR7NeTM4ckSug",
+  "tag_name": "v0.9.1",
   "target_commitish": "main",
-  "name": "v0.9.0",
+  "name": "v0.9.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-05T12:52:21Z",
-  "updated_at": "2026-12-05T12:52:52Z",
-  "published_at": "2026-12-05T12:52:52Z",
+  "created_at": "2026-12-12T08:04:57Z",
+  "updated_at": "2026-12-12T08:05:36Z",
+  "published_at": "2026-12-12T08:05:36Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/MinishLab/semble/tarball/v0.9.0",
-  "zipball_url": "https://api.github.com/repos/MinishLab/semble/zipball/v0.9.0",
-  "body": "## What's Changed\r\n* chore: Emit literal Unicode in CLI and MCP JSON by @novadev94 in https://github.com/MinishLab/semble/pull/340\r\n* feat: replace BM25 with Shimmer by @Pringled in https://github.com/MinishLab/semble/pull/341\r\n\r\n## New Contributors\r\n* @novadev94 made their first contribution in https://github.com/MinishLab/semble/pull/340\r\n\r\n**Full Changelog**: https://github.com/MinishLab/semble/compare/v0.8.0...v0.9.0",
+  "tarball_url": "https://api.github.com/repos/MinishLab/semble/tarball/v0.9.1",
+  "zipball_url": "https://api.github.com/repos/MinishLab/semble/zipball/v0.9.1",
+  "body": "## What's Changed\r\n* fix: MCP tool errors, model load timeout, parent ignore files and search wording by @Pringled in https://github.com/MinishLab/semble/pull/344\r\n* fix: detect GitHub Copilot CLI via copilot binary and ~/.copilot by @chencen-cz in https://github.com/MinishLab/semble/pull/338\r\n* fix: match agent instructions and sub-agents to the installed MCP setup by @Pringled in https://github.com/MinishLab/semble/pull/345\r\n\r\n## New Contributors\r\n* @chencen-cz made their first contribution in https://github.com/MinishLab/semble/pull/338\r\n\r\n**Full Changelog**: https://github.com/MinishLab/semble/compare/v0.9.0...v0.9.1",
   "mentions_count": 2
 }
