@@ -14,12 +14,12 @@ x install semble
 
 ## Code insight
 
-Total: **178,682** lines of code across **181** files in the top 5 languages.
+Total: **178,755** lines of code across **181** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 167,556 | 0 | 0 | 111 |
-| Python | 10,944 | 190 | 1,998 | 66 |
+| Python | 11,017 | 190 | 2,007 | 66 |
 | Toml | 128 | 11 | 19 | 2 |
 | Makefile | 26 | 0 | 8 | 1 |
 | Sh | 24 | 6 | 4 | 1 |
@@ -33,26 +33,26 @@ Total: **178,682** lines of code across **181** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.9.2` (2026-12-15)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-29
 
 ## Popularity
 
-- **Stars**: 6,600 · **Forks**: 301 · **Open issues**: 142 · **Contributors**: 14
+- **Stars**: 6,600 · **Forks**: 303 · **Open issues**: 142 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 176 · **Open PRs**: 1 · **Closed issues**: 136 · **Open issues**: 6 · **Commits**: 179
+- **Releases**: 39 · **Merged PRs**: 178 · **Open PRs**: 1 · **Closed issues**: 138 · **Open issues**: 4 · **Commits**: 181
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 4 | 10 | 1 | 7 | 5 | 10 |
-| last60d | 2026-10-29 | 8 | 16 | 1 | 17 | 5 | 15 |
-| 90d | 2026-09-29 | 10 | 30 | 1 | 37 | 5 | 29 |
-| last180d | 2026-07-01 | 20 | 62 | 1 | 60 | 6 | 60 |
-| 360d | 2026-01-02 | 39 | 176 | 1 | 136 | 6 | 178 |
-| last720d | 2025-01-07 | 39 | 176 | 1 | 136 | 6 | 179 |
+| 30d | 2026-11-29 | 3 | 12 | 1 | 7 | 3 | 0 |
+| last60d | 2026-10-30 | 7 | 18 | 1 | 18 | 3 | 0 |
+| 90d | 2026-09-30 | 10 | 31 | 1 | 39 | 3 | 0 |
+| last180d | 2026-07-02 | 20 | 64 | 1 | 61 | 4 | 0 |
+| 360d | 2026-01-03 | 39 | 178 | 1 | 138 | 4 | 0 |
+| last720d | 2025-01-08 | 39 | 178 | 1 | 138 | 4 | 181 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for semble lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:54:44Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:19:00Z._
