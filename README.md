@@ -37,7 +37,7 @@ Total: **178,755** lines of code across **181** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,600 · **Forks**: 303 · **Open issues**: 142 · **Contributors**: 16
+- **Stars**: 6,602 · **Forks**: 303 · **Open issues**: 142 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **178,755** lines of code across **181** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 3 | 12 | 1 | 7 | 3 | 0 |
-| last60d | 2026-10-30 | 7 | 18 | 1 | 18 | 3 | 0 |
-| 90d | 2026-09-30 | 10 | 31 | 1 | 39 | 3 | 0 |
-| last180d | 2026-07-02 | 20 | 64 | 1 | 61 | 4 | 0 |
-| 360d | 2026-01-03 | 39 | 178 | 1 | 138 | 4 | 0 |
-| last720d | 2025-01-08 | 39 | 178 | 1 | 138 | 4 | 181 |
+| 30d | 2026-11-30 | 3 | 12 | 1 | 7 | 3 | 12 |
+| last60d | 2026-10-31 | 7 | 18 | 1 | 18 | 3 | 17 |
+| 90d | 2026-10-01 | 10 | 31 | 1 | 39 | 3 | 31 |
+| last180d | 2026-07-03 | 20 | 62 | 1 | 60 | 4 | 62 |
+| 360d | 2026-01-04 | 39 | 178 | 1 | 138 | 4 | 180 |
+| last720d | 2025-01-09 | 39 | 178 | 1 | 138 | 4 | 181 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for semble lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:19:00Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:40:42Z._
